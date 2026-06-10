@@ -1,6 +1,6 @@
 # 考研修炼 RPG
 
-一个使用 React Native + Expo + TypeScript 开发的“考研学习游戏化成长 App”MVP。数据全部保存在本地 SQLite，暂时不需要后端。
+一个使用 React Native + Expo + TypeScript 开发的“考研学习游戏化成长 App”MVP。数据全部保存在本地 SQLite，暂时不需要后端。现在这版只支持数二英二，专业课是复旦875的同考，后面可能会更新
 
 ## 如何安装依赖
 
