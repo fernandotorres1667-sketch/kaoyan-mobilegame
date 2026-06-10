@@ -2,6 +2,7 @@
   "name": "kaoyan-rpg-growth-app",
   "version": "0.1.0",
   "private": true,
+  "license": "MIT",
   "main": "expo/AppEntry.js",
   "scripts": {
     "start": "expo start",
