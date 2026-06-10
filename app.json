@@ -23,6 +23,12 @@
     },
     "plugins": [
       "expo-status-bar"
-    ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "5e15c3ab-40b0-4077-9bbb-14baa4b2a42a"
+      }
+    },
+    "owner": "fernando1667"
   }
 }
